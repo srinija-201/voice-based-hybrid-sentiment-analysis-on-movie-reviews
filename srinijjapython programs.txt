@@ -1,0 +1,1776 @@
+multiplication table using for loop:
+
+n=int(input('enter a val'))        
+for i in range(1,11):
+    print(f'{n}*{i} =',n*i)
+o/p:enter a val2
+2*1 = 2
+2*2 = 4
+2*3 = 6
+2*4 = 8
+2*5 = 10
+2*6 = 12
+2*7 = 14
+2*8 = 16
+2*9 = 18
+2*10 = 20
+
+print even numbers upto given number:
+
+n=int(input('enter a val'))
+for i in range(0,n+1,2):
+    print(i)
+o/p:
+enter a val10
+0
+2
+4
+6
+8
+10
+print odd numbers using for loop upto given  number:
+
+n=int(input('enter a val'))
+for i in range(1,n+1,2):
+    print(i)
+    
+o/p:
+enter a val10
+1
+3
+5
+7
+9
+print odd numbers between given numbers:
+
+n=int(input('enter a val'))
+m=int(input('enter a val'))
+for n in range(n,m,1):
+    if n%2 ==0:
+      continue
+    else:
+        print(n)
+
+o/p:enter a val10
+    enter a val20
+11
+13
+15
+17
+19
+
+print numberbetween two numbers:
+n=int(input('enter a val'))
+m=int(input('enter a val'))
+k=int(input('enter a val'))
+flag=False #initoally we take flag false
+for n in range(n,m,1): """then check  values between given if num found then flag val changes to true so if condition checking if it true it return yes """
+    if n == k:
+        flag=True
+if flag:
+    print('yes')
+else:
+    print('no')
+
+sum of digits of a number:
+
+n=int(input('enter a val'))
+sum=0
+while n!=0:
+    rem=n%10
+    sum=sum+rem
+    n=n//10
+print(sum)
+
+
+o/p:
+
+enter a val1234
+10
+
+reverse of a number:
+
+n=int(input('enter a val'))
+sum=0
+while n!=0:
+    rem=n%10
+    sum=sum*10+rem
+    n=n//10
+print(sum)
+
+o/p:
+
+enter a val12321
+12321
+
+palindrome or not:
+
+n=int(input('enter a val'))
+sum=0
+k=n
+while n!=0:
+    rem=n%10
+    sum=sum*10+rem
+    n=n//10
+print(sum)
+if(sum==k):
+    print('palindrome')
+else:
+    print('not a palindrome')
+
+o/p:
+enter a val12321
+12321
+palindrome
+
+count number of digits in a number:
+
+n=int(input('enter a val'))
+count=0
+while n!=0:
+    n=n//10
+    count=count+1
+print(count)
+
+
+o/p:
+enter a val12345
+5
+
+Armstrong or not:
+
+n=int(input('enter a val'))
+sum=0
+k=n
+while n!=0:
+    rem=n%10
+    sum=sum+rem**3
+    n=n//10
+if(k==sum):
+    print('armstrong')
+else:
+    print('not armstrong')
+
+o/p:
+
+
+enter a val153
+Armstrong
+
+
+num between give number:
+
+
+n1=int(input('enter a n1,n2,k values'))
+n2=int(input('enter a n1,n2,k values'))
+k=int(input('enter a n1,n2,k values'))
+for k in range(n1<=k<=n2):
+    print('k is found')
+    break
+else:
+    print('k not found')
+another approach:
+
+n1=int(input('enter a n1,n2,k values'))
+n2=int(input('enter a n1,n2,k values'))
+k=int(input('enter a n1,n2,k values'))
+if((n1<=k) and (n2>=k)):
+    print('k found')
+else:
+    print('n2 not found')
+print('even numbers upto give number:
+
+
+n=int(input('enter a n1,n2,k values'))
+for i in range(0,n+1,2):
+    print(i)
+    
+    another approach:
+n=int(input('enter a n1,n2,k values'))
+for i in range(0,n+1):
+    if i%2==0:
+        print(i)
+
+prime or not:
+
+#prime a anumber which is divisible by  1 and itsself is called prime number
+#logics count val 2 then it is prime numberother wise not prime number
+#if we take intial val 2 and final val n so count must be 0 otherwise it is not prime
+#for example 100 is prime or noit we need to check if use above logic it take more time and space so we need minimize if it have factor it must below  sqrt(100)=10so if it is not prime it have definectly factors below 10 otherwise it doent have factors after sqrt(100)
+#so it reduce no.of checkings fo prime or not
+1st logic:
+
+n=int(input('enter a value'))
+count=0
+for i in range(1,n+1):
+    if(n%i)==0:
+        count+=1
+if count==2:
+    print('prime')
+else:
+    print('not prime')
+    
+2nd logic:
+
+n=int(input('enter a value'))
+count=0
+for i in range(2,n):
+    if(n%i)==0:
+        count+=1
+if count==0:
+    print('prime')
+else:
+    print('not prime')
+
+3rd logic:
+
+n=int(input('enter a value'))
+for i in range(2,n):
+    if(n%i)==0:
+        count+=1
+        if count>2:#instead of checking factors more than 2 itbbreak for example 20 it has 2,4,5,10this are all we need iterate upto 19 he due to using break it stop checking above 2 factor if num have 
+            break
+if count==2:
+    print('prime')
+else:
+    print('not prime')
+
+4th logic:
+""""actaully it is in flaot after using sqrtso we need to convert into integer"""
+n=int(input('enter a value'))
+count=0
+for i in range(2,int(n**0.5)+1):
+    if(n%i)==0:
+        count+=1
+        if count>2:
+           break
+if count==0:
+    print('prime')
+    
+else:
+    print('not prime')
+
+
+5th logic:
+
+n=int(input('enter a value'))
+for i in range(2,int(n**0.5)):
+    if(n%i)==0:
+        print('composite')
+        break
+
+else:
+    print('prime')
+
+factors of a given number:
+
+n=int(input('enter a val'))
+for i in range(1,n):
+    if (n%i)==0:
+        print(i)
+
+pinting different patterns:
+
+n=int(input('enter a val'))
+j1=1
+for i in range(n+1):
+    for j in range(i+1):
+        print(j1,end=' ')
+        j1+=1
+    print()
+output:
+1 
+2 3 
+4 5 6 
+7 8 9 10 
+11 12 13 14 15 
+16 17 18 19 20 21 
+22 23 24 25 26 27 28 
+29 30 31 32 33 34 35 36 
+
+
+n=int(input('enter a val'))
+for i in range(n+1):
+    for j in range(i+1):
+        print(i+1,end=' ')
+    
+    print()
+
+output:
+
+enter a val6
+1 
+2 2 
+3 3 3 
+4 4 4 4 
+5 5 5 5 5 
+6 6 6 6 6 6 
+7 7 7 7 7 7 7 
+
+n=int(input('enter a val'))
+for i in range(n+1):
+    for j in range(n-i):
+        print(n-i,end=' ')
+    
+    print()
+ 
+
+output:
+enter a val5
+5 5 5 5 5 
+4 4 4 4 
+3 3 3 
+2 2 
+1 
+
+n=int(input('enter a val'))
+for i in range(n+1):
+    for j in range(n-i):
+        print('*',end=' ')
+    
+    print()
+        
+output:
+enter a val6
+* * * * * * 
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+
+n=int(input('enter a val'))
+for i in range(n+1):
+    for j in range(i+1):
+        print('*',end=' ')
+    
+    print()
+        
+
+output:
+
+enter a val5
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+pattern:
+
+n=int(input('enter aval'))
+for i in range(n):
+    for j in range(n):
+        print(i+1,end=" ")
+    print()
+
+enter aval5
+1 1 1 1 1 
+2 2 2 2 2 
+3 3 3 3 3 
+4 4 4 4 4 
+5 5 5 5 5 
+
+n=int(input('enter aval'))
+k=1
+for i in range(n):
+    k=1
+    for j in range(n):
+        print(k,end=" ")
+        k+=1
+    print()
+enter aval5
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+1 2 3 4 5 
+
+
+n=int(input('enter aval'))
+for i in range(n):
+  
+    for j in range(n):
+        print('*',end=" ")
+     
+    print()
+enter aval5
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+n=int(input('enter aval'))
+for i in range(n):
+  
+    for j in range(n):
+        print(n-i,end=" ")
+     
+    print()
+
+enter aval5
+5 5 5 5 5 
+4 4 4 4 4 
+3 3 3 3 3 
+2 2 2 2 2 
+1 1 1 1 1 
+
+n=int(input('enter aval'))
+
+for i in range(n):
+    k=5
+    for j in range(n):
+        print(k,end=" ")
+        k-=1
+     
+    print()
+
+enter aval5
+5 4 3 2 1 
+5 4 3 2 1 
+5 4 3 2 1 
+5 4 3 2 1 
+5 4 3 2 1 
+
+n=int(input('enter a val'))
+for i in range(n):
+    for j in range(i+1):
+        print(j+1,end=" ")
+    print()
+enter a val5
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5 
+n=int(input('enter a val'))
+for i in range(n):
+    
+    for j in range(i+1):
+        print(n-j,end=" ")
+    print()
+
+enter a val5
+5 
+5 4 
+5 4 3 
+5 4 3 2 
+5 4 3 2 1 
+
+
+n=int(input('enter a val'))
+for i in range(n):
+    
+    for j in range(n-i):
+        print(j+1,end=" ")
+    print()
+
+enter a val5
+1 2 3 4 5 
+1 2 3 4 
+1 2 3 
+1 2 
+1 
+n=int(input('enter a val'))
+for i in range(n):
+    
+    for j in range(i+1):
+        
+        print(n-i+j,end=" ")
+        
+    print()
+    
+5 
+4 5 
+3 4 5 
+2 3 4 5 
+1 2 3 4 5 
+
+
+s="hello world"
+count=0
+for i in s:
+    count=count+1
+print(count)
+"""s="hello world"
+rev=s[: :-1]
+print(rev)"""
+"""s="wow"
+rev=s[: :-1]
+print(rev)
+if(s==rev):
+    print("palindrome")
+else:
+    print("not palindrome")"""
+"""n="helloworld"
+v=0
+c=0
+
+for i in n:
+    if (i=='a' or i=='e' or i=='i' or i=='o'or i=='u'):
+        v+=1
+    else:
+        c+=1
+print(v,c)"""
+"""s=input("eneter a string")
+freq={}
+for i in s:
+    if i in freq:
+        freq[i]+=1
+    else:
+        freq[i]=1
+print(freq)"""
+s=input('enter  a value')
+rev=" "
+for i in s:
+    rev=i+rev
+print(rev)
+
+strings:
+palindrome:
+n=input("enter a string")
+if n==n[ : : -1]:
+    print("palindrome",n)
+else:
+     print(" not a palindrome")
+another approach:
+n=input("enter a string")
+rev=" "
+for i in n:
+    rev=i+rev
+print(rev)
+if rev==n:
+    print("palindrome")
+else:
+    print("not palindrome") 
+another approach:
+
+n=int(input("enter a string"))
+s=str(n)
+rev=" "
+for i in s:
+    rev=i+rev
+print(rev)
+if rev==n:
+    print("palindrome")
+else:
+    print("not palindrome") 
+length of a string without using len():
+
+n=input("enter a string")
+count=0
+for i in n:
+    count+=1
+print(count)
+
+with using len:
+
+n=input("enter a string")
+l=len(n)
+print(l)
+
+remove ith character from string:
+
+n=input("enter a string")
+p=input("ith character to remove")
+s=" "
+for i in n:
+    if i!=p:
+        s=s+i
+print(s)
+removing spaces in string:
+
+
+n=input("enter a string")
+s=n.replace(" ","")
+print(s)
+
+print even words in string:
+
+n=input("enter a string")
+s=n.split()
+for i in s:
+    if len(i)%2==0:
+        print("even",i)
+print(s)
+
+return  index value without indexmethod:
+n=[10,30,45,20,90]
+key=45
+for i in range(len(n)):
+    if n[i]==key:
+        print(i)
+retur count of value without using countmetod:
+n=[10,30,20,45,20,90,20]
+key=20
+count=0
+for i in range(len(n)):
+    if n[i]==key:
+        count+=1
+print(count)
+adding two lists without extend metod()
+a=[10,20,30]
+b=[40,50,60]
+print(tuple(a[0:3]+b[0:3]))
+reverse each word in a string:
+a=input('enter a value').split()
+for i in a:
+    sum=""
+    for j in i:
+       sum=j+sum
+    print(sum,end=" ")
+
+
+""""a=input('enter a value').split()
+for i in a:
+    sum=""
+    for j in i:
+       sum=j+sum
+    print(sum,end=" ")"""
+"""a="srinija"
+b="abcdefg"
+if sorted(a)==sorted(b):
+    print("yes")
+else:
+    print("no")"""
+
+""""a=10
+b=0
+try:
+    n=a/b
+except:
+    print("zero exception")
+finally:
+    print("handling exception")"""
+
+
+
+a="the sun rises in the east"
+b=a.split()
+for i in b:
+    c=" "
+    for j in i:
+        c=j+c
+    print(c,end="")
+
+"""a=[1,2,3,4,5,6]
+sum1=0
+avg=0
+n=len(a)
+for i in a:
+    sum1=sum1+i
+avg=sum1/n
+print(sum1,avg)"""
+"""a=[1,2,3,4,2,4,5,5,5,6]
+b=set(a)
+print(list(b))"""
+"""a=[1,7,3,4,8,2,9]
+max=a[0]
+min=a[0]
+for i in range(len(a)):
+    for j in range(i+1,len(a)):
+        if a[i]>=a[j]:
+            a[i],a[j]=a[j],a[i]
+            
+print(a)"""
+"""a=[8,7,3,4,8,2,9]
+max1=a[0]
+min1=a[0]
+for i in range(len(a)):
+    if a[i]>=max1:
+        max1=a[i]
+    elif a[i]<=min1:
+        min1=a[i]
+print(max1,min1)"""
+"""a=[8,7,3,4,8,2,9]
+for i in a:
+    if i%2==0:
+        print(i,end=" ")"""
+"""a=[8,7,3,4,8,2,9]
+b=tuple(a)
+n=2
+if n in b:
+    print("true")
+else:
+    print("f")"""
+"""a=(8,7,3,4,8,2,9)
+e=0
+o=0
+for i in a:
+    if i%2==0:
+        e+=1
+    else:
+        o+=1
+print(o,e)"""
+"""a=(2,4,3,6)
+b=(7,5,1)
+c=a+b
+d=list(c)
+d.sort()
+print(d)"""
+"""a="srinijajdlwjdwjdlw"
+max1=0
+b=set(a)
+for i in b:
+    c=0
+    for j in a:
+        if i==j:
+            c+=1
+    if c>=max1:
+        max1=c
+        ch=i
+print(f"frequant char is {ch}",max1)"""
+a="srinija"
+if a[0].startswith('a,e,i,o,u,A,E,I,O,U'):
+    print("vowel")
+else:
+    print(" not vowel")
+
+second_max:
+
+
+"""import math
+a=[10,30,40,20,10,100,90,100]
+f_max,s_max=-math.inf,-math.inf
+for i in a:
+    if i>f_max:
+        s_max=f_max
+        f_max=i
+    elif i>s_max and i!=f_max:
+        s_max=i
+print(s_max)"""
+ 
+classes:   
+
+class student:
+    rno=129
+    name="srinija"
+    def read(self):
+        print("reading.....")
+    def write(self):
+        print("writing....")
+s1=student()
+print("rno",s1.rno)
+print("rno",s1.name)
+s1.read()
+s1.write()
+
+
+class student:
+    rno=129
+    name="srinija"
+    def read(self):
+        name="sri"
+        print("reading.....")
+        print("name",name)
+    def write(self):
+        print("writing....")
+s1=student()
+print("rno",s1.rno)
+print("rno",s1.name)
+s1.read()
+s1.write()
+
+inheritance:
+single level inheritance:
+class parent:
+    def show(self):
+        print("parent")
+class child(parent):
+    def display(self):
+        print("child")
+c1=child()
+c1.show()
+c1.display()  
+multi level inheritance:
+
+class gparent:
+    def me(self):
+        print("iam g parent..")
+class parent(gparent):
+    def show(self):
+        print("parent")
+class child(parent):
+    def display(self):
+        print("child")
+c1=child()
+c1.me()
+c1.show()
+c1.display()
+metod overloading:
+class parent:
+    def show(self,a=None,b=None):
+      print(a,b)
+c1=parent()
+c1.show()
+c1.show(10,20)
+c1.show(20,20)
+
+method overridden:
+class parent:
+    def show(self):
+      print("bike")
+class child(parent):
+    def show(self):
+      print("car")
+    
+c1=child()
+c1.show()
+
+prime nubers upto give numers:
+
+for i in range(10,100):
+    for j in range(2,i):
+        if i%j==0:
+            break
+    else:
+        print(i)
+
+def sum(a,b):
+    print(a,b)
+sum(b=10,a=20)#order is not important  based on name it assign value
+
+def sum(a,b):
+    print(a,b)
+sum(10,20)#order is mandatory in required orgument in f.call and f. def
+
+
+def sum(a=10,b=20):
+  print(a)
+  print(b)
+sum(a=20,b=30)#nimber arguments need not to be matched is called default arguments
+
+
+recursion:
+
+def fact(n):
+    if (n==1 or n==0):
+        return 1
+    else:
+        return n*fact(n-1)
+n=int(input("enter avalue"))
+result=fact(n)
+print(result)
+
+""""a=[1,2,3,4,5,6,7]
+print(a[::-1])
+s="srinija"
+print(s[::-1])
+a,b=0,1
+for i in range(10):
+    print(a,end=" ")
+    a,b=b,a+b
+n=int(input("enter a value"))
+for i in range(2,int(n**0.5)+1):
+    if n%i==0:
+        print("composite number")
+        break
+else:
+    print("prime number")
+for i in range(10,100):
+    for j in range(2,i):
+        if i%j==0:
+            break
+    else:
+        print(i)
+a="srinija"
+b="mam"
+if sorted(a)==sorted(b):
+    print("anagram")
+else:
+    print("not anagram")
+import math
+a=[1,9,7,5,4,3,8]
+max_1,s_max=-math.inf,-math.inf
+for i in a:
+    if  i>max_1:
+        s_max=max_1
+        max_1=i
+    elif  i>s_max and i!=max_1:
+        s_max=i
+print(s_max)
+a=[1,2,3,4,5,6,2,3,3,4,5,6]
+b=set(a)
+for i in b:
+    print(i,":",a.count(i)
+a=[1,2,3,4,5,6,2,3,3,4,5,6]
+b=set(a)
+
+for i in b:
+    c=0
+    for j in a:
+        if i==j:
+            c+=1
+            char=i
+    print(char,":",c)"""
+password strong or not:
+
+n=input("enter avalue")
+c=0
+k=0
+u=0
+l=0
+s=['!','#','$','%','^','&','*','@']
+for i in n:
+    if i.isnumeric():
+        c+=1
+    elif i in s:
+        k+=1
+    elif i.isupper():
+        u+=1
+    elif i.islower():
+        l+=1
+if (len(n)>8 and c>1 and k>=1 and u>=1 and l>=1):
+    print("strong password")
+else:
+    print("not")
+
+name="srinija"
+password="srinija@143A"
+count=0
+n=3
+
+for i in range(n):
+    pass_=input("enter password")
+    user_=input("enter a value")
+    if user_==name and pass_==password:
+       print("valid password and name")
+       break
+    else:
+        count+=1
+        if count>=3:
+            print("chances over")
+        else:
+            print(f"inavalid password {n-count} values left")
+to do list:
+
+
+task=[]
+n=0
+while True:
+    choice=eval(input("enter a value"))
+    if choice==1:
+        t1=input("enter  task")
+        t2=input("enter  task")
+        task.append({"tsk":t1,"done":True})
+        task.append({"tsk":t2,"done":False})
+        print()
+        n=len(task)
+        
+    elif choice==2:
+        if len(task)==0:
+            print("delete not possible")
+        else:
+            task.pop()
+            print(task)
+    elif choice==3:  
+        i=int(input("emter a avl"))
+        if task[i]["done"]==True:
+            print("done")
+        else:
+            print("not done")
+    else:
+        print("exit")
+        break
+        
+c={ 'Alice': {'Math': 90, 'English': 85}, 'Bob': {'Math': 70, 'English': 95} }
+a=[]
+b=[]
+for i,k in c.items():
+    s=0
+    avg=0
+    c=0
+    print(k)
+    for j,l in k.items():
+        c+=1
+        s=s+l
+    avg=s/c
+    b.append(avg)
+    a.append(i)
+
+d=dict(zip(a,b))
+print(d)
+        
+a=[12,13,18,16,20]
+b=sum(a)
+while True:
+    ch=int(input("enter a avalue"))
+    if  ch==1:
+        print("deposit money")
+        i=int(input("enter money to deposit"))
+        a.append(i)
+        b=sum(a)
+        print(b)
+    elif ch==2:
+        print("withdraw money")
+        j=int(input("input enter a value"))
+        a.remove(j)
+        b=sum(a)
+        print(f"money after withdraw{b}")
+   
+    elif ch==3:
+        print("check balance")
+        if b<0:
+           print("balance is empty")
+        else:
+           print("account contain money")
+    else:
+        print("not in bank")
+        break
+  a=["mango","apple","pine","kiwi","grape"]
+while True:
+    ch=int(input("enter  a value"))
+    if ch==1:
+        print("removing elementt ffrom the")
+        j=eval(input("enter Avalue"))
+        if j in a:
+            a.remove(j)
+        else:
+            print("j not found2")
+        print(a)
+    elif ch==2:
+        print("add element")
+        k=eval(input("enter Avalue"))
+        a.append(k)
+        print(a)
+    elif ch==3:
+        print("display elements")
+        print(a)
+    else:
+        print("list empty")
+        break
+for i in range(1,101):
+    if (i%3==0) and (i%5==0):
+        print("fizbuz")
+           
+    elif i%5==0:
+        print("buzz")
+    elif i%3==0:
+        print("friz")
+    else:
+       print(i)
+
+a="aeiouAEIOU"
+b="deevenasrinijamanasadeepu"
+c=0
+v=0
+for i in b:
+    if i in a:
+        v+=1
+    else:
+        c+=1
+print(c,v)
+
+
+a=['python', 'is', 'simple', 'and', 'powerful', 'python', 'is', 'popular',
+ 'for', 'data', 'science', 'learning', 'python', 'is', 'fun', 'python',
+ 'developers', 'use', 'python', 'for', 'web', 'development', 'machine',
+ 'learning', 'and', 'automation', 'python', 'is', 'everywhere']
+b=set(a)
+for i in b:
+    c=0
+    for j in a:
+        if i==j:
+         c+=1
+    char=i
+    print(f"count of char **{i}**{c}")
+
+for m in range(1,6):
+  a=[]
+  for i in range(1,6):
+      n=int(input(f"marks of subject{i}"))
+      a.append(n)
+  print(a)
+  s=sum(a)
+  if s>90:
+      print("A")
+  elif 90<=s>=70:
+      print("B")
+  elif 70<=s>=50:
+      print("C")
+  else:
+      print("f")
+
+n=int(input("enter a value"))
+avg=0
+for i in range(n):
+    c=0
+    sum_1=0
+    for j in range(1,5):
+        k=int(input(f"enter a amarks of subject{j}"))
+        c+=1
+        sum_1+=k
+    avg=sum_1/c
+    print(c)
+    print(avg)
+    print(sum_1)
+    if avg>=80:
+        print("A")
+    elif 80<avg>=60:
+        print("B")
+    elif 60<avg>=40:
+        print("C")
+    elif avg<40:
+        print("d")
+    else:
+        ("not attempt")
+        break
+
+p=input("enter password")
+u=0
+l=0
+n=0
+s=[
+    '!', '@', '#', '$', '%', '^', '&', '*', '(', ')',
+    '-', '_', '=', '+', '[', ']', '{', '}', '\\', '|',
+    ';', ':', "'", '"', ',', '<', '.', '>', '/', '?',
+    '`', '~'
+]
+s1=0
+for i in p:
+    if i in s:
+        s1+=1
+    elif i.islower():
+        l+=1
+    elif i.isdigit():
+        n+=1
+    elif i.isupper():
+        u+=1
+if (len(p)>8 and (u>0) and (l>0) and (n>0) and (s1>0)):
+    print("strong password")
+else:
+     print(" not strong password")
+
+
+a=[300,400,200,300,500,700]
+s=sum(a)
+while True:
+    print("1.intial abalance")
+    print("2.deposit money")
+    print("3.debit money")
+    print("4.finala balance")
+    ch=int(input("enter a avalue"))
+    if ch==1:
+        print(s)
+    elif ch==2:
+        i=int(input("enter  money"))
+        a.append(i)
+    elif ch==3:
+        j=int(input("enter aa value"))
+        s=s-j
+    elif ch==4:
+        print("money after debited")
+        print(s)
+    else:
+        print("account not exist")
+        break
+
+
+oops:
+
+
+class Animal:
+    def __init__(self):
+        self.type="type"
+        self.legs="legs"
+    def sleep(self):
+        print("inside parent class")
+        print("sleep....")
+    def run(self):
+        print("run....")
+    def eat(self):
+        print("eat....")
+class Dog(Animal):
+    def __init__(self):
+        pass
+    def sleep(self):
+        print("inside child class")
+        print("sleep....")
+    def bark(self):
+        print("dog barking..")
+c=Dog()
+c.sleep()#method overifing is done here
+c.eat()
+c.run()
+
+
+inside child class
+sleep....
+eat....
+run....
+method overridden happend and we need to acces methods in parent class as well:
+this is possible through super().parent method():
+class Animal:
+    def __init__(self):
+        self.type="type"
+        self.legs="legs"
+    def sleep(self):
+        print("inside parent class")
+        print("sleep....")
+    def run(self):
+        print("run....")
+    def eat(self):
+        print("eat....")
+class Dog(Animal):
+    def __init__(self):
+        pass
+    def sleep(self):
+        super().sleep()#overidden method is also accessed by using super().parentmethod()
+        print("inside child class")
+        print("sleep....")
+    def bark(self):
+        print("dog barking..")
+c=Dog()
+c.sleep()#method overifing is done here
+c.eat()
+c.run()
+
+output:
+inside parent class
+sleep....
+inside child class
+sleep....
+eat....
+run....
+
+
+class Animal:
+    def __init__(self):
+        self.type="helo"
+        self.legs="hii"
+        print(self.type , self.legs)
+    def sleep(self):
+        print("inside parent class")
+        print("sleep....")
+    def run(self):
+        print("run....")
+    def eat(self):
+        print("eat....")
+class Dog(Animal):
+    def __init__(self):
+        super().__init__()
+        self.type="omni"
+        self.legs="oo"
+        print(self.type , self.legs)
+    def sleep(self):
+        super().sleep()#overidden method is also accessed by using super().parentmethod()
+        print("inside child class")
+        print("sleep....")
+        
+    def bark(self):
+
+        print("dog barking..")
+c=Dog()
+c.sleep()#method overifing is done here
+c.eat()
+c.run()
+
+
+
+helo hii
+omni oo
+inside parent class
+sleep....
+inside child class
+sleep....
+eat....
+run....
+
+
+
+class Student:
+    def __init__(self,name,age,course):
+       self.name=name
+       self.age=age
+       self.course=course
+    def display_info(self):
+        print(self.age,self.name,self.course)
+    def update_course(self, new_course):
+        self.new_course=new_course
+        print(new_course)
+s1=Student("srinija",21,"cse")
+s2=Student("sri",22,"cse")
+s1.display_info()
+s1.update_course("AIML")
+s2.display_info()
+s2.update_course("ECE")
+
+output:
+21 srinija cse
+AIML
+22 sri cse
+ECE
+    
+
+
+class Vehicle:
+    def make(self):
+        print("manufacture")
+    def model (self):
+        print("model")
+    def year(self):
+        print("manufacture year")
+    def display_info(self,manu,model,year):
+        print("parent class")
+        self.manu=manu
+        self.model=model
+        self.year=year
+        print(self.manu,self.model,self.year)
+class Car(Vehicle):
+    def fuel_type (self):
+        print("fuel used petrol")
+    def display_info(self,manu,model,year):
+        
+        super().display_info(manu,model,year)
+        print("child class")
+        self.manu=manu
+        self.model=model
+        self.year=year
+        print(self.manu,self.model,self.year)
+c1= Car()
+c1.make()
+c1.model()
+c1.year()
+c1.fuel_type()
+c1.display_info("ibmm","royal",1990)
+        
+
+output:
+manufacture
+model
+manufacture year
+fuel used petrol
+parent class
+ibmm royal 1990
+child class
+ibmm royal 1990
+
+
+multilevel iheritnce:
+
+
+class Person: 
+    def __init__(self):
+        self.age=21
+        self.name="srinija"
+        print("name and age",self.age,self.name)
+class Student(Person):
+    def __init__(self):
+        super().__init__()
+        self.rollno=129        
+        self.course="iot"
+        print("rollno and course",self.rollno,self.course)
+        
+class ExamResult(Student):
+    percentage=None
+    result=None
+    def details(self,marks1,marks2,marks3):
+        self.m1=marks1
+        self.m2=marks2
+        self.m3=marks3
+        result=self.m1+self.m2+self.m3
+        percentage=result/100
+        print("result and oercentage",percentage,result)
+
+        
+e1=ExamResult()
+e1.details(30,50,99)
+output:
+name and age 21 srinija
+rollno and course 129 iot
+result and oercentage 1.79 179
+
+
+#include <stdio.h>
+
+int main() {
+    int a[10][10],b[10][10],c[10][10],r1,c1,r2,c2,i,j;
+    printf("enter rows and cols");
+    scanf("%d%d",&r1,&c1);
+    printf("enter rows and cols");
+    scanf("%d%d",&r2,&c2);
+    if(r1==r2 && c1==c2){
+        for(int i=0;i<r1;i++){
+            for(int j=0;j<c1;j++){
+                scanf("%d",&a[i][j]);
+            }
+        }
+        for(i=0;i<r1;i++){
+            for(j=0;j<c1;j++){
+                printf("%d\t",a[i][j]);
+            }
+            printf("\n");
+        }
+        for(i=0;i<r2;i++){
+            for(j=0;j<c2;j++){
+                scanf("%d",&b[i][j]);
+            }
+        }
+        for(i=0;i<r2;i++){
+            for(j=0;j<c2;j++){
+                printf("%d\t",b[i][j]);
+            }
+            printf("\n");
+        }
+        for(i=0;i<r1;i++){
+            for(j=0;j<c1;j++){
+                c[i][j]=a[i][j]+b[i][j];
+            }
+        }
+        printf("resultant matrix\n");
+        for(i=0;i<r1;i++){
+            for(j=0;j<c1;j++){
+                //printf("resultant matrix");
+                printf("%d\t",c[i][j]);
+            }
+            printf("\n");
+        }
+        
+       
+    }
+    else{
+        printf("addition not possible");
+    }
+
+    
+    return 0;
+}
+
+additionoftwo matrix:
+
+enter rows and cols2 2
+enter rows and cols2 2
+1 2 3 4
+1	2	
+3	4	
+2 3 4 5
+2	3	
+4	5	
+resultant matrix
+3	5	
+7	9	
+
+
+
+#include <stdio.h>
+
+int main() {
+    char ch;
+    int i = 0;           // Initialize index
+    char str[30];
+    
+    printf("Enter a string: ");
+    
+    ch = getchar();
+    while (ch != '\n') { // leave space for '\0'
+        str[i] = ch;
+        i++;
+        ch = getchar();
+    }
+    str[i] = '\0'; // Null terminate
+    
+    printf("Entered string: ");
+    i = 0;
+    while (str[i] != '\0') {
+        putchar(str[i]);
+        i++;
+    }
+
+    return 0;
+}
+
+
+
+#include <stdio.h>
+
+int main() {
+    char ch='a';
+    int c=67;
+    printf("%d\n",ch);#it give ascii of 'a' and below give ascii oc 67
+    printf("%c",c);
+    
+
+    return 0;
+}
+
+printing ascii  values from a to z:
+
+
+#include <stdio.h>
+
+int main() {
+    char ch;
+    for(int ch='a';ch<='z';ch++){
+        printf("%c-%d\n",ch,ch);
+    }
+
+    return 0;
+}
+
+
+to convert into upper case:
+
+
+#include <stdio.h>
+
+int main() {
+    char str1[20],str2[20];
+    int i=0;
+    printf("enter a astring");
+    scanf("%s",str1);
+    while(str1[i]!='\0'){
+        str2[i]=str1[i]-32;
+        i++;
+    }
+    printf("%s",str2);
+    
+    
+    
+
+    return 0;
+}
+
+
+#include <stdio.h>
+
+int main() {
+    int a,b,sum=0;
+    printf("ente a avlue\n");
+    scanf("%d%d",&a,&b);
+    int *p1,*p2;
+    p1=&a;
+    p2=&b;
+    sum=*p1+*p2;
+  
+    printf("sum=%d\n",sum);
+     printf("a=%u,b=%u",p1,p2);
+    
+}    
+      
+
+
+#include <stdio.h>
+
+int main() {
+    int a[3]={10,20,30};
+    int *p,i;
+    for(i=0;i<3;i++){
+        printf("%u-a[%d]=%d\n",p+i,i,a[i]);
+    }
+    return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+    int a[3]={10,20,30};
+    int *p,i;
+    p=a;
+    for(i=0;i<3;i++){
+        printf("%d\n",*(p+i));
+    }
+    return 0;
+}
+
+name mangling when user want to call private variable   from outside at that time name mangling used _function name__privatevvariablename this is called name mangling
+
+
+
+n= [1, [2, 3], [4, 5, 6], 7, [8, 9]]
+m=[]
+for i in n:
+   if isinstance(i,list):
+       for j in i:
+           m.append(j)
+   else:
+       m.append(i)
+print(m)
+
+
+class Animal:
+    def __init__(self,type):
+        self.type=type
+        print(self.type)
+        
+    def sleep(self):
+        print("sleep")
+    def eat(self):
+        print("eat....")
+    def name(self):
+        print("some name")
+    def sound(self):
+        print("some sound")
+class Dog(Animal):
+    def __init__(self,type):
+        self.type=type
+        print(self.type)
+        print("child1")
+    def name(self):
+        print("dog")
+    def sound(self):
+        print("bark")
+class Cat(Animal):
+    def __init__(self,type):
+        self.type=type
+        print(self.type)
+        print("child2")
+    def name(self):
+        print("catg")
+    def sound(self):
+        print("purr")
+c=Cat("omnivorous1")
+c.sleep()
+c.eat()
+c.sound()
+c.name()
+d=Dog("omnivorous1")
+c.sleep()
+c.eat()
+c.sound()
+c.name()
+
+    
+    class Student:
+    def __init__(self,name,rno,marks):
+        self.name=name
+        self.rno=rno
+        self.marks=marks
+    def det(self):
+        print(f"student name is{self.name}")
+        print(f"student rno is{self.rno}")
+        print(f"student marks is{self.marks}")
+s=Student("srinija",129,99)
+s.det()
+
+
+
+def val(age):
+    if age.isdigit():
+        print("okkk")
+    else:
+        raise ValueError("value error")
+try:
+    n=input("enter a val")
+    val(n)
+except ValueError as ve:
+    print(ve)
+
+
+
+
+Create a custom iterator class that returns the first n prime numbers:
+
+class iterator_prime:
+    def __init__(self,n):
+        self.n=n
+    def __iter__(self):
+        self.initial=2
+        return self
+    def __next__(self):
+        for i in range(self.initial,self.n):
+            self.initial+=1
+            for j in range(2,i):
+                if i%j==0:
+                    break
+            else:
+                return i
+        raise StopIteration
+s=iter(iterator_prime(20))
+for p in s:
+    print(p)
+
+
+Write a generator function that yields all vowels from a given string one by one:
+
+def generator_1(n,m):
+     for  i in n:
+         if i in m:
+             yield i
+    
+for k in generator_1("srinijadeevenahotty",['a','e','i','o','u','A','E','I','O','U']):
+    print(k,end="")
+
+Implement a generator that produces an infinite arithmetic progression starting from a given number with a given step:
+
+
+
+def generator_1(n,m):
+    start=n
+    while True:
+        yield start
+        start+=m
+for i in generator_1(5,2):
+    print(i)
+        
+
+
+
+class iterator:
+    def __init__(self,n):
+        self.n=n
+    def __iter__(self):
+        self.initial=1
+        return self
+    def __next__(self):
+        while True:
+            if self.initial<=self.n:
+                result=self.initial**2
+                self.initial+=1
+                return result
+                
+            
+            else:
+                raise StopIteration
+for i in iterator(10):
+    print(i)
+        
+
+def generator(n):
+    a,b=0,1
+    for i in range(n):
+        yield a
+        a,b=b,a+b
+for i in generator(10):
+    print(i)
+
+
+def generator(s,e):
+    for i in range(s,e):
+        for j in range(2,i):
+            if i%j==0:
+                break
+        else:
+            yield i 
+    
+for i in generator(10,100):
+    print(i)
+
+    
+
+
+
+ 
+        
+ 
+    
+        
+        
+        
+        
+        
+
+
+    
+      
+        
+
+
+
+        
+
+
+
+
+
+
+

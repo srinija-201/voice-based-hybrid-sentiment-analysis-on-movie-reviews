@@ -1,0 +1,476 @@
+<html>
+<head>
+<title>demo html</title>
+</head>
+<body>
+<h1 id="h1">hello SRINIJA iam ur best version</h1>
+<button type="button" onclick='getElementById("h1").innerHTML="hii dear"'>button</button><br>
+<script>
+document.write("hello")
+window.alert("okk  jann welcome to my world")
+console.log("hello")
+</script><br>
+<button type="button" onclick="print()">print  me</button>
+</body>
+
+</html>
+
+
+variables example:
+<html>
+<head>
+<script>
+function add(){
+var a,b,c,res=0;
+a=20;
+b=30
+c=90
+res=a+b+c;
+window.alert("sum of num"+res)
+
+}
+
+
+</script>
+<body onload="add();">
+<h> demonstrate variables</h1>
+
+</body>
+</head></html>
+
+user defined functions:
+<html>
+<head>
+<title> user defined functions</title></head>
+<body>
+<script>
+function add(){
+var x,y;
+x=90;
+y=90;
+return x+y;
+
+}
+var sum=add();
+document.write(sum)
+</script>
+</body>
+</html>
+another form:
+<html>
+<head>
+<title> user defined functions</title></head>
+<body>
+<script>
+function add(x,y){
+document.write("sum of",x+y)
+
+}
+var x,y;
+x=90;
+y=80;
+add(x,y);
+</script>
+</body>
+</html>
+simple calculator:
+
+<head>
+<style>
+.b{
+background-color:green;
+color:red;
+}
+
+</style>
+<script>
+function ac(){
+document.getElementById("res").value="";
+}
+function show(input){
+document.getElementById("res").value+=input;
+}
+function cal(){
+var op=eval(document.getElementById("res").value);
+document.getElementById("res").value=op;
+}
+
+
+
+
+
+</script></head>
+<body>
+<table border='1' rows='5' columns='4' lennth="100%" breadth="100%">
+<tr><td colspan="4" class="b"><center><b>Simple Calculator</b></center></tr>
+<tr>
+<td colspan="3"><input  class="b" type="text" id="res"> </td>
+<td align="center"><button type="button"  class="b" onclick="ac()">Ac</button></td>
+</tr>
+<tr>
+<td align="center"><button type="button" class="b" onclick="show('1')">1</button></td>
+<td align="center"><button type="button" class="b" onclick="show('2')">2</button></td>
+<td align="center"><button type="button" class="b" onclick="show('3')">3</button></td>
+<td align="center"><button type="button" class="b" onclick="show('+')">+</button></td>
+</tr>
+<tr>
+<td align="center"><button type="button" class="b" onclick="show('4')">4</button></td>
+<td align="center"><button type="button" class="b" onclick="show('5')">5</button></td>
+<td align="center"><button type="button" class="b"onclick="show('6')">6</button></td>
+<td align="center"><button type="button" class="b" onclick="show('-')">-</button></td>
+</tr>
+<tr>
+<td align="center"><button type="button" class="b" onclick="show('7')">7</button></td>
+<td align="center"><button type="button" class="b" onclick="show('8')">8</button></td>
+<td align="center"><button type="button" class="b" onclick="show('9')">9</button> </td>
+<td align="center"><button type="button" class="b" onclick="show('*')">*</button></td>
+</tr>
+<tr>
+<td align="center"><button type="button" class="b" onclick="show('0')">0</button> </td>
+<td align="center"><button type="button" class="b" onclick="show('%')">%</button> </td>
+<td align="center"><button type="button" class="b" onclick="show('/')">/</button></td>
+<td align="center"><button type="button" class="b" onclick="cal()">=</button></td>
+</tr>
+
+
+
+</table>
+</body>
+
+</html>
+using is else:
+<html>
+<head>
+<style> 
+.b{
+  background-color:green;
+  color:red;}
+</style>
+<script>
+function age(){
+if((document.getElementById("res").value)>18){
+window.alert("eligible for vote")}
+else{
+window.alert("not eligible for vote")}
+}
+
+
+
+</script>
+</head>
+<body>
+<input type="text" id="res" class="b"><br>
+<button onclick="age();" class="b">verify</button>
+</body>
+</html>
+ another way:
+<html>
+<head>
+<style> 
+.b{
+  background-color:green;
+  color:red;}
+</style>
+<script>
+function age(){
+if((document.getElementById("res").value)>18){
+document.getElementById("res").value="eligible for voting";}
+else{
+document.getElementById("res").value="not eligible for voting";}
+}
+
+
+
+</script>
+</head>
+<body>
+<input type="text" id="res" class="b"><br>
+<button onclick="age();" class="b">verify</button>
+</body>
+</html>
+
+
+<html>
+<head>
+<style> 
+.b{
+  background-color:green;
+  color:red;}
+</style>
+<script>
+function age(){
+if((document.getElementById("res").value)==(document.getElementById("mes").value)){
+document.getElementById("yes").value="both are equal";}
+else{
+document.getElementById("yes").value=" not equal";}
+}
+
+
+
+</script>
+</head>
+<body>
+<input type="text" id="res" class="b"><br>
+<input type="text" id="mes" class="b"><br>
+<input type="text" id="yes" class="b"><br>
+
+
+<button onclick="age();" class="b">verify</button>
+</body>
+</html>
+
+switch case:
+
+
+<html>
+<head>
+<script>
+
+function pg(){
+
+ document.getElementById("p").value=(parseFloat(document.getElementById("m2").value)/parseFloat(document.getElementById("m1").value))*100
+ 
+  }
+function grade(){
+ var s=document.getElementById("p").value
+ var k;
+  switch(parseInt(s/10)){
+
+  case 9:k="very good";
+         break;
+           
+  case 8:k="good";
+         break;
+
+  case 7:k="average";
+         break;
+  case 6:k=" below average";
+         break;
+  default:k=window.alert("failed")
+          break;
+}
+document.getElementById("p1").value=k
+}
+</script>
+</head>
+<body>
+enter max marks:<input type="text" id="m1"><br>
+enter obtained marks:<input type="text" id="m2"><br>
+<button type="button" onclick="pg()">submit</button><br>
+enter percentage:<input type="text" id="p"><br>
+enter grade:<input type="text" id="p1"><br>
+<button onclick="grade()">grade</button>
+
+
+
+</body>
+</html>
+
+<html>
+<body>
+<h1>iterative statements</h1>
+<h2 id="res"></h2>
+<script>
+var res=0;
+for(var i=0;i<=10;i++){
+ res=res+i
+}
+document.write("result is",res)
+
+</script>
+</body>
+</html>
+
+objects and number methods in js:
+<html>
+<body>
+<script>
+var x=15;
+var y=10;
+var z=5.647392;
+var n=new Number()
+var p=x.toString(16)
+var q=z.toPrecision(2)
+var a=x.toExponential(3)
+var b=z.toFixed(3)
+document.write(typeof x+"<br>")
+document.write(typeof y+"<br>")
+document.write(typeof z+"<br>")
+document.write(typeof n+"<br>")
+document.write(typeof p+"<br>")
+document.write(q+"<br>")
+document.write(a+"<br>")
+document.write(b+"<br>")
+document.write(Number.MIN_VALUE+"<br>")
+document.write(Number.MAX_VALUE+"<br>")
+document.write(Number.POSITIVE_INFINITY+"<br>")
+document.write(Number.NEGATIVE_INFINITY+"<br>")
+document.write(Number.NaN+"<br>")
+</script>
+</body>
+</html>
+
+string methods:
+<html>
+<body>
+<script>
+var x="krishna plz support me";
+var y=new String("hello world");
+document.write(y.indexOf("l")+"<br>")
+document.write(x.lastIndexOf("s")+"<br>")
+document.write(x.replace("krishna","kannanya")+"<br>")
+document.write(x.search("s")+"<br>")
+document.write(x.substring(1,9)+"<br>")
+document.write(x.substr(0,6)+"<br>")
+document.write(x.slice(1,10)+"<br>")
+document.write(x.toUpperCase()+"<br>")
+document.write(x.toLowerCase()+"<br>")
+document.write(x.charAt(5)+"<br>")
+document.write(x.length+"<br>")
+
+
+
+
+</script>
+</body>
+</html>
+
+array:
+
+
+<html>
+<body>
+<script>
+var x=[10,20,30,40,50]
+var b=new Array(10,90,30)
+var a={"name":"srinija","rno":129,"age":21}
+document.write(typeof x+"<br>")
+document.write(typeof b+"<br>")
+document.write(b.length+"<br>")
+document.write(typeof a+"<br>")
+document.write(a.name+"<br>")
+document.write(a.rno+"<br>")
+document.write(delete a["name"]+"<br>")
+document.write(b+"<br>")
+document.write(a["age"]+"<br>")
+var c=[1,2,3,4,5,6]
+for(var i=0;i<c.length;i++){
+document.write(c[i]+"<br>")}
+document.write(Array.isArray(x)+"<br>")
+</script>
+</body>
+</html>
+
+array methods:
+
+
+<html>
+<body>
+<script>
+var a=[10,20,30,40,50]
+var b=[3,2,9,8,6,1]
+varc=[1,2,3,4]
+document.write(a.join("srinija")+"<br>")
+document.write(b.sort()+"<br>")
+document.write(b.reverse()+"<br>")
+document.write(b.push()+"<br>")
+document.write(b.pop()+"<br>")
+document.write(b.shift()+"<br>")
+document.write(b.unshift()+"<br>")
+document.write(a.splice(0,2,3,4)+"<br>")
+document.write(a.concat(b)+"<br>")
+document.write(a.slice(1,3)+"<br>")
+</script>
+</body>
+</html>
+
+
+date creation in js:
+
+<html>
+<body>
+<script>
+var a=new Date()
+var b=new Date("2004,01,26,12:02:00")
+var c=new Date("2004")
+var m=new Date(100000000000)
+document.write(a+"<br>")
+document.write(b+"<br>")
+document.write(c+"<br>")
+document.write(m+"<br>")
+</script>
+</body>
+</html>
+
+get date methods:
+
+
+<html>
+<body>
+<script>
+var a=new Date()
+document.write(a.getFullYear()+"<br>")
+document.write(a.getMonth()+"<br>")
+document.write(a.getDate()+"<br>")
+document.write(a.getDay()+"<br>")
+document.write(a.getHours()+"<br>")
+document.write(a.getMinutes()+"<br>")
+document.write(a.getSeconds()+"<br>")
+document.write(a.getMilliseconds()+"<br>")
+</script>
+</body>
+</html>
+
+
+set Method:
+
+<html>
+<body>
+<script>
+var a=new Date()
+a.setFullYear(2004,0)
+document.write(a+"<br>")
+a.setDate(12)
+document.write(a+"<br>")
+a.setHours(12)
+document.write(a+"<br>")
+a.setMinutes(30)
+document.write(a+"<br>")
+a.setMilliseconds(120000)
+document.write(a+"<br>")
+a.setTime(1000000)
+document.write(a+"<br>")
+</script>
+</body>
+</html>
+
+
+math object properties and methods:
+
+<html>
+<body>
+<script>
+document.write(Math.E+"<br>")
+document.write(Math.SQRT2+"<br>")
+document.write(Math.SQRT1_2+"<br>")
+document.write(Math.LN2+"<br>")
+document.write(Math.LN10+"<br>")
+document.write(Math.LOG10E+"<br>")
+document.write(Math.LOG2E+"<br>")
+document.write(Math.abs(-10)+"<br>")
+document.write(Math.min(1,4,2,3,9)+"<br>")
+document.write(Math.max(12,3,52,7)+"<br>")
+document.write(Math.ceil(5.3)+"<br>")
+document.write(Math.floor(9.7)+"<br>")
+document.write(Math.sqrt(2)+"<br>")
+document.write(Math.cbrt(7)+"<br>")
+document.write(Math.exp(2)+"<br>")
+document.write(Math.pow(2,3)+"<br>")
+document.write(Math.random()+"<br>")
+document.write(Math.trunc(3.5)+"<br>")
+document.write(Math.sin(2)+"<br>")
+document.write(Math.cos(30)+"<br>")
+document.write(Math.tan(1)+"<br>")
+</script>
+</body>
+</html>
